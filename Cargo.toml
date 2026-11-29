@@ -115,6 +115,8 @@ version = "0.56"
 # means coordinated API changes across process_watcher.rs.
 [target.'cfg(windows)'.dependencies.wmi]
 version = "0.14"
+# chrono (default feature) is unmaintained (RUSTSEC-2026-0543) and unused here
+default-features = false
 
 # Windows-specific dependencies
 # NOTE: bump to 0.62 deferred - needs Windows-host runtime testing.  Surface
